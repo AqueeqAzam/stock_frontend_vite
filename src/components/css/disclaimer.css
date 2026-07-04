@@ -1,0 +1,143 @@
+/* components/css/disclaimer.css */
+
+.disclaimer-page {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.disclaimer-hero {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  padding: 60px 20px;
+  text-align: center;
+  color: white;
+}
+
+.disclaimer-hero h1 {
+  font-size: 2.5em;
+  margin: 0 0 10px;
+}
+
+.disclaimer-hero p {
+  font-size: 1.1em;
+  opacity: 0.85;
+}
+
+.disclaimer-container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+.disclaimer-intro {
+  font-size: 1.15rem;
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 40px;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  border-left: 4px solid #667eea;
+}
+
+.disclaimer-section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 28px 32px;
+  margin-bottom: 20px;
+  display: flex;
+  gap: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  border: 1px solid #e8ecf1;
+}
+
+.section-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.section-body {
+  flex: 1;
+}
+
+.section-body h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0d1117;
+  margin: 0 0 10px;
+}
+
+.section-body p {
+  color: #555;
+  line-height: 1.8;
+  margin: 0 0 8px;
+}
+
+.highlight-red {
+  color: #d63031;
+  font-weight: 500;
+}
+
+.disclaimer-section a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.disclaimer-section a:hover {
+  text-decoration: underline;
+}
+
+.disclaimer-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+.disclaimer-list li {
+  padding: 8px 0 8px 28px;
+  position: relative;
+  color: #444;
+  line-height: 1.6;
+}
+
+.disclaimer-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #22c55e;
+  font-weight: 700;
+}
+
+.disclaimer-footer {
+  text-align: center;
+  margin-top: 48px;
+  padding: 32px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 14px;
+  color: #fff;
+}
+
+.disclaimer-footer p {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+
+.footer-sub {
+  font-size: 0.9rem !important;
+  font-weight: 400 !important;
+  opacity: 0.85;
+}
+
+@media (max-width: 768px) {
+  .disclaimer-section {
+    flex-direction: column;
+    gap: 12px;
+    padding: 24px 20px;
+  }
+  
+  .disclaimer-hero h1 {
+    font-size: 2rem;
+  }
+}

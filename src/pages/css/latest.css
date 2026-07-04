@@ -1,0 +1,209 @@
+/* latest.css */
+.hero-content {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #1a73e8;
+}
+
+.hero-subtitle {
+  font-size: 1.1rem;
+  color: #5f6368;
+}
+
+.search-form {
+  margin-top: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  justify-content: space-between; /* Input on left, button on right */
+  align-items: center; /* Vertically align */
+  gap: 1rem; /* Space between input and button */
+  max-width: 600px; /* Increased to fit both elements */
+  margin: 0 auto; /* Center the group */
+  flex-wrap: nowrap; /* Prevent stacking */
+}
+
+.ticker-input {
+  flex: 1; /* Input takes available space */
+  min-width: 150px; /* Reduced for smaller screens */
+  max-width: 300px; /* Cap input width */
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #dfe1e5;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.ticker-input:focus {
+  border-color: #1a73e8;
+}
+
+.search-btn {
+  flex-shrink: 0; /* Prevent button from shrinking */
+  padding: 0.7rem 1.5rem;
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.search-btn:hover {
+  background-color: #1558b0;
+}
+
+.search-btn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Responsive adjustments */
+@media (max-width: 500px) {
+  .form-group {
+    gap: 0.5rem; /* Reduce gap */
+  }
+  .ticker-input {
+    min-width: 120px; /* Further reduce min-width */
+    max-width: 200px; /* Adjust max-width */
+    font-size: 0.9rem; /* Smaller font */
+  }
+  .search-btn {
+    padding: 0.7rem 1rem; /* Smaller button */
+    font-size: 0.9rem;
+  }
+}
+
+/* Rest of your styles remain unchanged */
+.error {
+  color: red;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.loading {
+  text-align: center;
+  margin: 1rem 0;
+  color: #5f6368;
+}
+
+.loading-spinner {
+  border: 3px solid #ccc;
+  border-top: 3px solid #1a73e8;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  animation: spin 1s linear infinite;
+  margin-right: 8px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.news-section {
+  margin-top: 2rem;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.news-card {
+  background-color: #fff;
+  border: 1px solid #dadce0;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 1px 3px rgba(60, 64, 67, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-4px);
+}
+
+.news-card h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #202124;
+}
+
+.news-card p {
+  font-size: 0.95rem;
+  color: #5f6368;
+  margin-bottom: 0.5rem;
+}
+
+.news-link {
+  display: inline-block;
+  font-size: 0.9rem;
+  color: #1a73e8;
+  text-decoration: none;
+  margin-top: 0.5rem;
+}
+
+.news-link:hover {
+  text-decoration: underline;
+}
+
+.news-meta {
+  font-size: 0.85rem;
+  color: #5f6368;
+}
+
+.sentiment-positive {
+  color: green;
+  font-weight: bold;
+}
+
+.sentiment-negative {
+  color: red;
+  font-weight: bold;
+}
+
+.no-data {
+  text-align: center;
+  color: #5f6368;
+}
+
+.predict-btn {
+  margin-top: 2rem;
+  display: block;
+  padding: 0.8rem 2rem;
+  background-color: #34a853;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  transition: background-color 0.2s ease;
+}
+
+.predict-btn:hover {
+  background-color: #0c7c36;
+}

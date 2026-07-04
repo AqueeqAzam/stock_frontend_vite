@@ -1,0 +1,72 @@
+/* Container */
+.contact-container {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.05);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #202124;
+  line-height: 1.7;
+}
+
+/* Header */
+.contact-container h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a73e8;
+  margin-bottom: 1rem;
+}
+
+/* Section Titles */
+.contact-container h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #333;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Paragraphs */
+.contact-container p {
+  font-size: 1rem;
+  color: #5f6368;
+  margin-bottom: 0.5rem;
+}
+
+/* Email Highlight */
+.contact-container .email {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-weight: 600;
+  color: #d93025;
+  background-color: #fce8e6;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+}
+
+/* Footer */
+.contact-container .footer-note {
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: #70757a;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .contact-container {
+    margin: 2rem 1rem;
+    padding: 1.5rem;
+  }
+
+  .contact-container h1 {
+    font-size: 1.6rem;
+  }
+
+  .contact-container h2 {
+    font-size: 1.1rem;
+  }
+}

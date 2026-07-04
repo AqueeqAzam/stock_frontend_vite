@@ -1,0 +1,299 @@
+
+.trends-page {
+    min-height: 100vh;
+    background: #f8f9fa;
+  }
+
+  .trends-hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 50px 20px;
+    text-align: center;
+    color: white;
+  }
+
+  .trends-hero-content h1 {
+    font-size: 2.5em;
+    margin: 0 0 10px;
+  }
+
+  .trends-hero-content p {
+    font-size: 1.1em;
+    opacity: 0.9;
+  }
+
+  .trends-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+  }
+
+  /* Market Mood Card */
+  .mood-card {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  }
+
+  .mood-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+  }
+
+  .mood-emoji {
+    font-size: 50px;
+  }
+
+  .mood-info h2 {
+    margin: 0;
+    color: #1a1a2e;
+  }
+
+  .mood-label {
+    color: #666;
+    font-size: 14px;
+  }
+
+  .mood-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: center;
+  }
+
+  .mood-stat {
+    padding: 15px;
+    background: #f5f6fa;
+    border-radius: 10px;
+  }
+
+  .stat-value {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a2e;
+  }
+
+  .stat-label {
+    font-size: 12px;
+    color: #999;
+    text-transform: uppercase;
+  }
+
+  .unusual-activity {
+    margin-top: 20px;
+    padding: 15px;
+    background: #fff8e1;
+    border-radius: 10px;
+    border-left: 4px solid #ff9800;
+  }
+
+  .unusual-activity h4 {
+    margin: 0 0 10px;
+  }
+
+  .spike-item {
+    font-size: 13px;
+    margin: 5px 0;
+    color: #666;
+  }
+
+  /* Trending Table */
+  .trending-section {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  }
+
+  .trending-section h2 {
+    margin: 0 0 5px;
+    color: #1a1a2e;
+  }
+
+  .section-desc {
+    color: #666;
+    margin-bottom: 20px;
+  }
+
+  .trending-table-wrapper {
+    overflow-x: auto;
+  }
+
+  .trends-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .trends-table th {
+    text-align: left;
+    padding: 12px 15px;
+    background: #f5f6fa;
+    color: #666;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .trends-table td {
+    padding: 15px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .hot-row {
+    background: #fff8e1;
+  }
+
+  .rank-badge {
+    background: #667eea;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .ticker-link {
+    font-weight: 700;
+    color: #1a1a2e;
+  }
+
+  .hot-badge {
+    margin-left: 5px;
+  }
+
+  .activity-cell {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .activity-count {
+    font-weight: 700;
+    font-size: 16px;
+  }
+
+  .activity-label {
+    font-size: 11px;
+    color: #999;
+  }
+
+  .sentiment-bar {
+    min-width: 120px;
+  }
+
+  .sentiment-track {
+    height: 6px;
+    background: #e0e0e0;
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 5px;
+  }
+
+  .sentiment-fill {
+    height: 100%;
+    border-radius: 3px;
+    transition: width 0.5s;
+  }
+
+  .sentiment-text {
+    font-size: 11px;
+    color: #666;
+  }
+
+  .buy-sell-ratio {
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .buy-count { color: #00b894; }
+  .sell-count { color: #d63031; }
+  .separator { color: #999; margin: 0 5px; }
+
+  .trend-direction {
+    font-size: 13px;
+    text-transform: capitalize;
+  }
+
+  .no-data {
+    text-align: center;
+    color: #999;
+    padding: 40px !important;
+  }
+
+  /* Activity Timeline */
+  .activity-section {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  }
+
+  .timeline-chart {
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    height: 150px;
+    padding: 10px 0;
+  }
+
+  .timeline-bar-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+  }
+
+  .timeline-bar {
+    width: 80%;
+    background: linear-gradient(to top, #667eea, #764ba2);
+    border-radius: 3px 3px 0 0;
+    min-height: 2px;
+    transition: height 0.3s;
+  }
+
+  .timeline-hour {
+    font-size: 10px;
+    color: #999;
+    margin-top: 5px;
+  }
+
+  /* Loading */
+  .trends-loading {
+    text-align: center;
+    padding: 100px 20px;
+  }
+
+  .loading-spinner {
+    width: 50px;
+    height: 50px;
+    border: 4px solid #e0e0e0;
+    border-top-color: #667eea;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px;
+  }
+
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+
+  .trends-error {
+    text-align: center;
+    padding: 100px 20px;
+    color: #d63031;
+  }
+
+  @media (max-width: 768px) {
+    .mood-stats {
+      grid-template-columns: 1fr;
+    }
+    
+    .trends-hero-content h1 {
+      font-size: 1.8em;
+    }
+  }

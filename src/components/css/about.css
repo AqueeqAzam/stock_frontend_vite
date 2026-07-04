@@ -1,0 +1,378 @@
+/* components/css/about.css */
+
+.about-page {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+/* Hero */
+.about-hero {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  padding: 80px 20px;
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(102, 126, 234, 0.1) 0%, transparent 50%);
+  animation: rotate 30s linear infinite;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.about-hero h1 {
+  font-size: 3em;
+  font-weight: 800;
+  margin: 0 0 15px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-subtitle {
+  font-size: 1.3em;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Container */
+.about-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+}
+
+/* Intro */
+.about-intro {
+  text-align: center;
+  font-size: 1.2em;
+  color: #444;
+  line-height: 1.8;
+  padding: 30px;
+  background: white;
+  border-radius: 16px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Sections */
+.about-section {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.section-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.about-section h2 {
+  font-size: 1.8em;
+  color: #1a1a2e;
+  margin: 0 0 25px;
+}
+
+.section-content p {
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.highlight-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+  border-left: 4px solid #ff9800;
+}
+
+.highlight-box span {
+  font-size: 30px;
+}
+
+.highlight-box p {
+  margin: 0;
+  font-weight: 600;
+  color: #e65100;
+}
+
+/* Features Grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.feature-card {
+  padding: 25px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  font-size: 1.1em;
+  color: #1a1a2e;
+  margin: 0 0 10px;
+}
+
+.feature-card p {
+  color: #666;
+  font-size: 0.95em;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Philosophy */
+.philosophy-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.philosophy-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.phil-number {
+  font-size: 2em;
+  font-weight: 800;
+  color: #667eea;
+  opacity: 0.3;
+  min-width: 50px;
+}
+
+.philosophy-item p {
+  color: #555;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.philosophy-quote {
+  text-align: center;
+  padding: 25px;
+  margin-top: 25px;
+  background: linear-gradient(135deg, #f5f0ff, #ede7f6);
+  border-radius: 12px;
+  font-size: 1.1em;
+  color: #5e35b1;
+}
+
+/* Safety */
+.safety-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.safety-item {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  background: #f0faf0;
+  border-radius: 10px;
+  align-items: flex-start;
+}
+
+.safety-icon {
+  font-size: 25px;
+  flex-shrink: 0;
+}
+
+.safety-item strong {
+  display: block;
+  color: #1a1a2e;
+  margin-bottom: 5px;
+}
+
+.safety-item p {
+  color: #666;
+  font-size: 0.9em;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.legal-links {
+  text-align: center;
+  color: #666;
+  margin-top: 20px;
+}
+
+.legal-links a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.legal-links a:hover {
+  text-decoration: underline;
+}
+
+/* Why Us */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.why-card {
+  padding: 25px;
+  background: linear-gradient(135deg, #f8f9fa, #e8ecff);
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.why-card:hover {
+  transform: translateY(-4px);
+}
+
+.why-icon {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.why-card h3 {
+  font-size: 1.05em;
+  color: #1a1a2e;
+  margin: 0 0 10px;
+}
+
+.why-card p {
+  color: #666;
+  font-size: 0.9em;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.why-closing {
+  text-align: center;
+  font-size: 1.1em;
+  color: #333;
+  margin-top: 25px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+/* Future Timeline */
+.future-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.future-item {
+  display: flex;
+  gap: 20px;
+  position: relative;
+  padding-bottom: 30px;
+}
+
+.future-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 30px;
+  bottom: 0;
+  width: 2px;
+  background: #e0e0e0;
+}
+
+.future-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #667eea;
+  flex-shrink: 0;
+  margin-top: 5px;
+  position: relative;
+  z-index: 1;
+}
+
+.future-dot.highlight {
+  background: #ff9800;
+  box-shadow: 0 0 15px rgba(255, 152, 0, 0.4);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 5px rgba(255, 152, 0, 0.4); }
+  50% { box-shadow: 0 0 20px rgba(255, 152, 0, 0.8); }
+}
+
+.future-content h3 {
+  margin: 0 0 5px;
+  color: #1a1a2e;
+  font-size: 1.1em;
+}
+
+.future-content p {
+  color: #666;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 2em;
+  }
+  
+  .about-section {
+    padding: 25px;
+  }
+  
+  .features-grid,
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .safety-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .philosophy-item {
+    flex-direction: column;
+    gap: 5px;
+  }
+}

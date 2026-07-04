@@ -1,0 +1,12 @@
+.result-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.result-page-title {
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+}

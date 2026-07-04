@@ -1,0 +1,145 @@
+/* components/css/PrivacyPolicy.css */
+
+.privacy-page {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.privacy-hero {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  padding: 60px 20px;
+  text-align: center;
+  color: white;
+}
+
+.privacy-hero h1 {
+  font-size: 2.5em;
+  margin: 0 0 10px;
+}
+
+.privacy-hero p {
+  font-size: 1.1em;
+  opacity: 0.85;
+}
+
+.privacy-container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+.privacy-intro {
+  font-size: 1.15rem;
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 36px;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  border-left: 4px solid #667eea;
+}
+
+.privacy-section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 28px 32px;
+  margin-bottom: 18px;
+  display: flex;
+  gap: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  border: 1px solid #e8ecf1;
+}
+
+.privacy-section.highlight {
+  border-left: 4px solid #22c55e;
+  background: #f0fdf4;
+}
+
+.section-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.section-body {
+  flex: 1;
+}
+
+.section-body h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0d1117;
+  margin: 0 0 12px;
+}
+
+.section-body p {
+  color: #555;
+  line-height: 1.8;
+  margin: 0 0 10px;
+}
+
+.section-body ul {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+}
+
+.section-body ul li {
+  padding: 6px 0 6px 26px;
+  position: relative;
+  color: #444;
+  line-height: 1.6;
+}
+
+.section-body ul li::before {
+  content: '•';
+  position: absolute;
+  left: 8px;
+  color: #667eea;
+  font-weight: 700;
+  font-size: 1.2em;
+}
+
+.privacy-section.highlight .section-body ul li::before {
+  color: #22c55e;
+}
+
+.last-updated {
+  font-size: 0.85rem;
+  color: #999;
+  font-style: italic;
+  margin-top: 12px !important;
+}
+
+.privacy-footer {
+  text-align: center;
+  margin-top: 48px;
+  padding: 32px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 14px;
+  color: #fff;
+}
+
+.privacy-footer p {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+
+.footer-sub {
+  font-size: 0.9rem !important;
+  font-weight: 400 !important;
+  opacity: 0.85;
+}
+
+@media (max-width: 768px) {
+  .privacy-section {
+    flex-direction: column;
+    gap: 12px;
+    padding: 24px 20px;
+  }
+  
+  .privacy-hero h1 {
+    font-size: 2rem;
+  }
+}
